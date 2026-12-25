@@ -2,6 +2,8 @@
 
 A Streamlit web app that estimates the price of a used car in Pakistan. The price comes from a scikit-learn Random Forest model.
 
+**Live app:** https://autovaluate-pk.streamlit.app
+
 ## How it works
 
 1. **Data:** `data/used_cars.csv` holds 10,589 PakWheels listings. `check_data.py` prints its size, columns and missing values.
